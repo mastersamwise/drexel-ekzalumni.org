@@ -1,0 +1,7 @@
+- calling stored procedures from php 
+    https://stackoverflow.com/questions/3966747/how-to-call-a-mysql-stored-procedure-from-within-php-code
+    
+    Examples from ChatGPT: https://chatgpt.com/c/679f33f0-e9e4-800c-92fc-f5f33c8e12ff
+    
+- grabbing the logged-in user of the WordPress site
+    https://chatgpt.com/c/679f36d4-1b4c-800c-8f4e-e3863acccd08

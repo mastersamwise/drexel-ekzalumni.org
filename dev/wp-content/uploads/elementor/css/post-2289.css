@@ -1,0 +1,26 @@
+.elementor-2289 .elementor-element.elementor-element-a5066ba{--display:flex;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );color:var( --e-global-color-primary );}.elementor-2289 .elementor-element.elementor-element-3025351{--display:flex;}/* Start custom CSS for html, class: .elementor-element-2808443 */#eventRecords {
+    width: 50%;
+    border-collapse: collapse;
+}
+#eventRecords th, #eventRecords td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+#eventRecords th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+.pagination {
+    margin: 20px 0;
+}
+.page-link {
+    margin: 0 5px;
+    padding: 5px 10px;
+    background-color: #0073aa;
+    color: white;
+    text-decoration: none;
+}
+.page-link:hover {
+    background-color: #005177;
+}/* End custom CSS */
