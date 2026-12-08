@@ -1,4 +1,11 @@
-# CakePHP 3
+
+wp-config.php
+wp-admin/
+wp-content/uploads/
+wp-content/cache/
+wp-content/debug.log
+.vscode/
+.DS_Store
 
 /vendor/*
 /config/app.php
